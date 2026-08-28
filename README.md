@@ -1,1 +1,1 @@
-# Cereso-app-practica
+# Curso-app-practica
